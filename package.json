@@ -1,0 +1,12 @@
+{
+  "name": "new-folder",
+  "version": "1.0.0",
+  "description": "",
+  "main": "toc.js",
+  "scripts": {
+      "start": "node toc.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
