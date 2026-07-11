@@ -1,0 +1,37 @@
+.first {
+  background-color: aqua;
+  height: 100px;
+  width: 100px;
+  border: 2px solid #FFFFFF;
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+  text-align: center;
+}
+.second {
+  background-color: brown;
+  height: 100px;
+  width: 100px;
+  border: 2px solid goldenrod;
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+  text-align: center;
+}
+
+.third {
+  background-color: teal;
+  height: 100px;
+  width: 100px;
+  border: 2px double white;
+  border-radius: 100%;
+  -webkit-border-radius: 10%;
+  -moz-border-radius: 100%;
+  -ms-border-radius: 100%;
+  -o-border-radius: 100%;
+  text-align: center;
+}

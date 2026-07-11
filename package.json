@@ -4,9 +4,10 @@
   "description": "",
   "main": "toc.js",
   "scripts": {
-      "start": "node toc.js"
+    "start": "node toc.js"
   },
   "keywords": [],
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "type": "commonjs"
 }
